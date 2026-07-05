@@ -1,0 +1,5 @@
+ENTERPRISE ARCHITECTURE POLICY:
+- All core user database systems must reside inside the 'production' namespace.
+- The standard monitoring agent stack utilized is Prometheus mixed with Grafana sidecars.
+- Critical Alert: If a pod encounters an image pulling failure (ErrImagePull), the standard remediation protocol dictates checking the enterprise container registry permissions before running 'kubectl rollout restart'.
+- The backup retention cycle for all persistent volumes is strictly set to 30 days.

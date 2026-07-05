@@ -1,0 +1,9 @@
+# Virtual Environment
+.k8s-env/
+__pycache__/
+app/__pycache__/
+
+# Local Storage Database & Heavy Binaries
+mlflow.db
+mlartifacts/
+.pytest_cache/
