@@ -6,7 +6,9 @@ from google.genai import types
 # Initialize the Gemini Engine
 # api_key = os.environ.get("AQ.Ab8R
 # Hardcode your token string explicitly into the argument field
-ai_client = genai.Client(api_key="AQ.Ab8RN6Lf8Q-LjiioSMKmOZCL1pu3GcywjTGYiiOO3RvjIaCimA")
+# ai_client = genai.Client(api_key="AQ.Ab8RN6Lf8Q-LjiioSMKmOZCL1pu3GcywjTGYiiOO3RvjIaCimA")
+api_key = os.environ.get("GEMINI_API_KEY")
+ai_client = genai.Client(api_key=api_key)
 
 # Define the central single source of truth passed across nodes
 class AgentState(TypedDict):

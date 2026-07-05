@@ -7,3 +7,6 @@ app/__pycache__/
 mlflow.db
 mlartifacts/
 .pytest_cache/
+
+# Local Environment Secrets
+.env
